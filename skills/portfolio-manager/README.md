@@ -35,7 +35,7 @@ This one runs last and needs the other outputs to work properly.
 
 ## Licence
 
-MIT. See [LICENSE](../../LICENSE).
+Apache-2.0. See [LICENSE](../../LICENSE). Anyone who uses or builds on this work must keep the [NOTICE](../../NOTICE) file and credit Vidwaan Singhania.
 
 ## Disclaimer
 
